@@ -1,4 +1,8 @@
-# Arquitetura _teste_
+## Navegue pelo documento:
+
+* [Arquitetura](https://github.com/InovaCPS/busca-lattes/wiki#arquitetura-teste)
+
+# Arquitetura
 
 Este sistema adota a filosofia de microsserviços. O MPV contém três sistemas independentes:
 
