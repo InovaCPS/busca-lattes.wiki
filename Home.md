@@ -1,6 +1,6 @@
 ## Navegue pelo documento:
 
-* [Arquitetura](https://github.com/InovaCPS/busca-lattes/wiki#arquitetura-teste)
+* [Arquitetura](https://github.com/InovaCPS/busca-lattes/wiki/Arquitetura)
 
 # Arquitetura
 
